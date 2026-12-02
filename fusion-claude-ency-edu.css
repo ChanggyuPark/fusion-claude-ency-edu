@@ -262,3 +262,33 @@
 
 /* Sixshop: hide only education page placeholder; keep global site header/footer */
 body.ency-fusion-claude-edu-route-active #page2769013{display:none!important}
+
+/* v07: Guard button fills and section backgrounds against Sixshop global themes. */
+#ency-fusion-claude-edu-app a.btn,
+#ency-fusion-claude-edu-app a.btn:link,
+#ency-fusion-claude-edu-app a.btn:visited{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  opacity:1!important;visibility:visible!important;text-decoration:none!important;
+}
+#ency-fusion-claude-edu-app a.btn-primary,
+#ency-fusion-claude-edu-app a.btn-primary:link,
+#ency-fusion-claude-edu-app a.btn-primary:visited{
+  background:linear-gradient(108deg,#00c4b4 0%,#087c9e 52%,#356de0 100%)!important;
+  background-color:#087c9e!important;color:#fff!important;border:0!important;
+}
+#ency-fusion-claude-edu-app .consult{
+  background:linear-gradient(108deg,#00c4b4 0%,#087c9e 52%,#356de0 100%)!important;
+  color:#fff!important;
+}
+#ency-fusion-claude-edu-app .consult a.btn,
+#ency-fusion-claude-edu-app .consult a.btn:link,
+#ency-fusion-claude-edu-app .consult a.btn:visited{
+  background:#fff!important;background-color:#fff!important;color:#101214!important;
+}
+#ency-fusion-claude-edu-app a.textlink{
+  color:inherit!important;background:none!important;
+  border-bottom:2px solid currentColor!important;
+}
+#ency-fusion-claude-edu-app .edu-form-fallback a.btn{
+  background:linear-gradient(108deg,#00c4b4 0%,#087c9e 52%,#356de0 100%)!important;color:#fff!important;
+}
